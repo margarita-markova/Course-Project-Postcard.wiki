@@ -12,24 +12,24 @@
 
 ## 1.3 Обновление ленты фотографий
 
-![](https://ibb.co/fGyiFL)
+![](https://image.ibb.co/codiFL/activity3.jpg)
 
 Полный размер [здесь](https://ibb.co/fGyiFL).
 
 ## 1.4 Просмотр дополнительной информации о фотографии
 
-![](https://ibb.co/hvVPN0)
+![](https://image.ibb.co/j7gnaL/activity4.jpg)
 
 Полный размер [здесь](https://ibb.co/hvVPN0).
 
 ## 1.5 Поиск фотографий по ключевому слову (словам)
 
-![](https://ibb.co/jOaxaL)
+![](https://image.ibb.co/f8xAvL/activity5.jpg)
 
 Полный размер [здесь](https://ibb.co/jOaxaL).
 
 ## 1.6 Выход из аккаунта Flickr
 
-![](https://ibb.co/dkDHaL)
+![](https://image.ibb.co/dPo5Uf/activity6.jpg)
 
 Полный размер [здесь](https://ibb.co/dkDHaL).
