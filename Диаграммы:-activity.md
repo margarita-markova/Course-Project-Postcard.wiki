@@ -1,12 +1,12 @@
 ## 1.1 Вход в аккаунт Flickr
 
-![](https://ibb.co/eOCw20)
+![](https://image.ibb.co/j9gZpf/activity1.jpg)
 
 Полный размер [здесь](https://ibb.co/eOCw20).
 
 ## 1.2 Просмотр последних фотографий, добавленных пользователями Flickr
 
-![](https://ibb.co/crg0Uf)
+![](https://image.ibb.co/fK10Uf/activity2.jpg)
 
 Полный размер [здесь](https://ibb.co/crg0Uf).
 
